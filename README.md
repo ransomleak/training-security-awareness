@@ -1,5 +1,7 @@
 # Free Security Awareness Training for Employees — Open Source Interactive SCORM Library
 
+> **Branding notice:** Due to widespread subversion of the licensing rules, all SCORM packages are now **branded by default**. A white-labeled version can be provided **upon request and in accordance with the [licensing rules](#license-free-security-awareness-training-for-small-business-and-nonprofits)**: email us at [info@ransomleak.com](mailto:info@ransomleak.com).
+
 **130+ free, open-source security awareness training exercises for employees** — hands-on, interactive SCORM modules covering phishing awareness training, phishing simulation, GDPR training, EU AI Act compliance, AI security (OWASP Top 10 for LLM and Agentic Applications), and more. **Free for individuals, nonprofits, and small businesses with fewer than 25 employees. Discounted Enterprise pricing for universities and educational institutions.** Built for people who want to retain what they learn and share it with others.
 
 ![Free interactive security awareness training demo — first-person phishing awareness training exercise in a 3D office](/Assets/demo.gif)
@@ -63,7 +65,7 @@ Every exercise is a **SCORM .zip file** — ready to import into any LMS (Moodle
 
 The repo root contains full course packages. The `Individual Exercises` folder contains standalone exercises if you want to build a custom security awareness curriculum.
 
-**The content is fully white-labeled** — no logos, no backlinks, no attribution required inside the modules. Who can use it, and on what terms, is covered in the [license section](#license-free-security-awareness-training-for-small-business-and-nonprofits) below.
+**The content is branded by default. Can be white-labeled upon request** Reach out to [info@ransomleak.com](mailto:info@ransomleak.com) for more info. Who can request white-labeled content, and on what terms, is covered in the [license section](#license-free-security-awareness-training-for-small-business-and-nonprofits) below.
 
 ---
 
@@ -74,6 +76,8 @@ This open-source security awareness training library is published under the **Ra
 - **An individual.** Learning on your own (students included), or teaching as a freelance security trainer or consultant (workshops included)
 - **A nonprofit or charity.** Free security awareness training for nonprofits, no strings attached
 - **A small business with fewer than 25 employees.** Count everyone, including contractors and staff of affiliated entities
+
+**Branding:** the content is branded by default. Eligible users can get a white-labeled version upon request, subject to the terms of this license, by emailing [info@ransomleak.com](mailto:info@ransomleak.com).
 
 Under the free license you can import the modules into any LMS, run them for your team, embed them in your own employee security awareness training program, and use them in workshops you deliver. Redistributing or reselling the content as a standalone product is prohibited, and so is delivering it to third-party clients as a service (see [security awareness training for MSPs](#security-awareness-training-for-msps)).
 
@@ -412,9 +416,9 @@ The library covers the awareness training expectations of SOC 2, ISO 27001, HIPA
 
 Not under the free license. MSPs, consultancies, and anyone delivering the content to third-party clients as a service need the [MSP Plan](#security-awareness-training-for-msps).
 
-### Is the content white-labeled?
+### How do I get a white-labeled version?
 
-Yes. The SCORM modules contain no RansomLeak logos, backlinks, or required attribution, so you can present them under your own branding inside your LMS.
+The content is branded by default. It can be white-labeled upon request, in accordance with the [licensing rules](#license-free-security-awareness-training-for-small-business-and-nonprofits). Email [info@ransomleak.com](mailto:info@ransomleak.com) to request it.
 
 ### How is this different from other free security awareness training?
 
