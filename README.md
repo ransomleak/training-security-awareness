@@ -2,7 +2,7 @@
 
 > **Branding notice:** Due to widespread subversion of the licensing rules, all SCORM packages are now **branded by default**. A white-labeled version can be provided **upon request and in accordance with the [licensing rules](#license-free-security-awareness-training-for-small-business-and-nonprofits)**: email us at [info@ransomleak.com](mailto:info@ransomleak.com).
 
-**130+ free, open-source security awareness training exercises for employees** — hands-on, interactive SCORM modules covering phishing awareness training, phishing simulation, GDPR training, EU AI Act compliance, AI security (OWASP Top 10 for LLM and Agentic Applications), and more. **Free for individuals, nonprofits, and small businesses with fewer than 25 employees. Discounted Enterprise pricing for universities and educational institutions.** Built for people who want to retain what they learn and share it with others.
+**200+ free, open-source security awareness training exercises for employees** — hands-on, interactive SCORM modules covering phishing awareness training, phishing simulation, GDPR training, EU AI Act compliance, AI security (OWASP Top 10 for LLM and Agentic Applications), and more. **Free for individuals, nonprofits, and small businesses with fewer than 25 employees. Discounted Enterprise pricing for universities and educational institutions.** Built for people who want to retain what they learn and share it with others.
 
 ![Free interactive security awareness training demo — first-person phishing awareness training exercise in a 3D office](/Assets/demo.gif)
 
@@ -743,7 +743,7 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 ### Is this security awareness training really free?
 
-Yes. Individuals, nonprofits, and organizations with fewer than 25 employees can download and use all 130+ SCORM modules free of charge under the [RansomLeak Community License](#license-free-security-awareness-training-for-small-business-and-nonprofits). Larger organizations need the [Enterprise Plan](#enterprise-plan), or can [contact us](https://ransomleak.com/contact-us/) about co-marketing terms if they have no training budget.
+Yes. Individuals, nonprofits, and organizations with fewer than 25 employees can download and use all 200+ SCORM modules free of charge under the [RansomLeak Community License](#license-free-security-awareness-training-for-small-business-and-nonprofits). Larger organizations need the [Enterprise Plan](#enterprise-plan), or can [contact us](https://ransomleak.com/contact-us/) about co-marketing terms if they have no training budget.
 
 ### Is there a discount for universities and educational institutions?
 
