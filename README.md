@@ -6,7 +6,7 @@
 
 ![Free interactive security awareness training demo — first-person phishing awareness training exercise in a 3D office](/Assets/demo.gif)
 
-👥 **[Talk to the Founders](https://ransomleak.com/contact-us/)**  &nbsp;|&nbsp; 🔗 **[Browse the Full Library](https://ransomleak.com/learning)** &nbsp;|&nbsp; 🎮 **[Try a live phishing awareness demo](https://ransomleak.com/exercises/phishing/)**
+👥 **[Talk to the Founders](https://ransomleak.com/contact-us/)**  &nbsp;|&nbsp; 🔗 **[Browse the Full Library](https://ransomleak.com/learning)** &nbsp;|&nbsp; 🎮 **[Try a live phishing awareness demo](https://ransomleak.com/exercises/phishing/)** &nbsp;|&nbsp; 🛠️ **[Build Custom Exercises](https://ransomleak.com/exercise-builder/)**
 
 ---
 
@@ -14,6 +14,7 @@
 
 - [Why this free security awareness training is different](#why-this-free-security-awareness-training-is-different)
 - [SCORM security awareness training modules, ready for any LMS](#scorm-security-awareness-training-modules-ready-for-any-lms)
+- [Build custom security awareness scenarios with the Exercise Builder](#build-custom-security-awareness-scenarios-with-the-exercise-builder)
 - [License: free security awareness training for small business and nonprofits](#license-free-security-awareness-training-for-small-business-and-nonprofits)
 - [Enterprise security awareness training & phishing simulation platform](#enterprise-security-awareness-training--phishing-simulation-platform)
   - [Enterprise Plan](#enterprise-plan)
@@ -81,6 +82,14 @@ Every exercise is a **SCORM .zip file** — ready to import into any LMS (Moodle
 The repo root contains full course packages. The `Individual Exercises` folder contains standalone exercises if you want to build a custom security awareness curriculum.
 
 **The content is branded by default. Can be white-labeled upon request** Reach out to [info@ransomleak.com](mailto:info@ransomleak.com) for more info. Who can request white-labeled content, and on what terms, is covered in the [license section](#license-free-security-awareness-training-for-small-business-and-nonprofits) below.
+
+---
+
+## Build custom security awareness scenarios with the Exercise Builder
+
+Need an exercise built around your own tools, policies, and threats? The [RansomLeak Exercise Builder](https://ransomleak.com/exercise-builder/) turns a written brief into a playable 3D or 2D security awareness exercise. You approve the outline before anything is built, review the draft in the real player, and brand it with your name, logo, colors, and domains.
+
+**Want custom scenarios for your organization?** Reach out at [info@ransomleak.com](mailto:info@ransomleak.com) and we will build them with you.
 
 ---
 
