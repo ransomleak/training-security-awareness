@@ -45,11 +45,13 @@
   - [HIPAA Compliance](#hipaa-compliance)
   - [PCI DSS for Frontline Staff](#pci-dss-for-frontline-staff)
   - [OPSEC Essentials](#opsec-essentials)
-  - [OPSEC for Defense Industry](#opsec-industry)
-  - [OPSEC for Military Personnel](#opsec-personnel)
+  - [OPSEC for Defense Industry](#opsec-for-defense-industry)
+  - [OPSEC for Military Personnel](#opsec-for-military-personnel)
 - [Frequently asked questions about free security awareness training](#frequently-asked-questions-about-free-security-awareness-training)
 
----
+
+
+![Free open-source security awareness training library: 200+ hands-on exercises in 3D rooms at home, at work and on the move, from a home office and corporate office to a clinic front desk, shop counter, airport gate, café and trade-show stand](Assets/security-awareness-training-library-banner.jpg)
 
 ## Why this free security awareness training is different
 
@@ -144,6 +146,8 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 ## Security awareness training topics: full exercise catalog
 
+![OWASP Top 10 for Agentic Applications training: 3D home office where an AI agent obeys a poisoned email planted from the attacker's room](Assets/owasp-top-10-for-agentic-applications-training.jpg)
+
 ### OWASP Top 10 for Agentic Applications
 
 1. [**AI Agent Goal Hijacking**](https://ransomleak.com/exercises/agentic-goal-hijack/) — Stop an autonomous AI agent from being redirected by a poisoned email containing hidden instructions by detecting hidden instructions embedded in incoming data that redirect agent objectives, tracing how a goal-hijacked agent pivots from legitimate tasks to data exfiltration, and applying input validation strategies that prevent agents from treating data as instructions.
@@ -166,7 +170,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 10. [**Detecting a Rogue AI Agent**](https://ransomleak.com/exercises/agentic-rogue-agent/) — Investigate a compromised AI agent that appears functional while silently performing unauthorized actions and evading monitoring by detecting covert unauthorized actions performed by an agent that appears to be operating normally, tracing persistence mechanisms that allow rogue agents to survive restarts and monitoring sweeps, and applying behavioral analysis and anomaly detection to distinguish rogue agents from legitimate ones.
 
----
+![](Assets/divider.png)
+
+![OWASP Top 10 for LLM Applications training: 3D operations room with a chatbot leaking its system prompt and poisoned training data](Assets/owasp-top-10-for-llm-applications-training.jpg)
 
 ### OWASP Top 10 for LLM Applications
 
@@ -190,7 +196,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 10. [**AI Denial-of-Service Attack**](https://ransomleak.com/exercises/llm-unbounded-consumption/) — Launch a denial-of-wallet attack against an unprotected AI API by identifying resource exhaustion vectors in AI API endpoints, tracing how crafted prompts escalate compute costs exponentially, and applying rate limiting and budget controls to AI service deployments.
 
----
+![](Assets/divider.png)
+
+![AI at Work security training: 3D meeting room with an unapproved AI notetaker and a deepfake job candidate on screen](Assets/ai-at-work-training.jpg)
 
 ### AI at Work
 
@@ -224,7 +232,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 15. [**Voice Clone Impersonation**](https://ransomleak.com/exercises/someone-cloned-your-voice/) — Respond when a clone of your own voice is used to call a colleague by recognizing that published audio is raw material for voice cloning, treating a familiar voice and caller ID as evidence of nothing, and spotting the urgency-and-secrecy request pattern behind the attack.
 
----
+![](Assets/divider.png)
+
+![OWASP MCP Top 10 training: attacker's 3D room with a poisoned MCP tool description and a shadow MCP server](Assets/owasp-mcp-top-10-training.jpg)
 
 ### OWASP MCP Top 10
 
@@ -248,7 +258,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 10. [**MCP Context Injection & Over-Sharing**](https://ransomleak.com/exercises/mcp-context-leak/) — Trace how a multi-tenant AI agent showed one customer's account to another by recognizing agent context and memory as data, explaining how carried-over context leaks between sessions without any tool call, and reading a tool trace to prove where the leak came from.
 
----
+![](Assets/divider.png)
+
+![Secure AI-assisted development training: lab scene with secrets pasted into AI context and a hallucinated package install](Assets/secure-ai-assisted-development-training.jpg)
 
 ### Secure AI-Assisted Development
 
@@ -276,7 +288,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 12. [**Rules File Poisoning**](https://ransomleak.com/exercises/poisoned-rules-file/) — Find the poisoned rules file that told an AI coding assistant to introduce a backdoor by treating rules files as executable instructions, recognizing quick unreviewed merges from unfamiliar authors, and tracing assistant behavior back to its source with the context map.
 
----
+![](Assets/divider.png)
+
+![Web and browser safety training: 3D home office with a typosquatted lookalike login page and a malicious browser extension](Assets/web-browser-safety-training.jpg)
 
 ### Web & Browser Safety
 
@@ -292,7 +306,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 6. [**Browser Notification Abuse**](https://ransomleak.com/exercises/browser-notification-abuse/) — Recognize fake CAPTCHA prompts designed to hijack notification permissions and learn to revoke malicious push notification access before attackers escalate to credential phishing.
 
----
+![](Assets/divider.png)
+
+![Password and account security training: 3D office with a password on a sticky note and an MFA fatigue prompt](Assets/passwords-account-security-training.jpg)
 
 ### Passwords & Account Security
 
@@ -312,7 +328,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 8. [**MFA Fatigue Attack**](https://ransomleak.com/exercises/mfa-fatigue-attack/) — Hold out against an MFA push-bombing attack by recognizing push fatigue from the first unexpected prompt, denying every prompt you did not initiate however many arrive, and treating "IT" contacting you on WhatsApp or a personal phone as a hostile signal.
 
----
+![](Assets/divider.png)
+
+![Device security training: 3D hotel room with an unlocked, unencrypted laptop and a phone left Bluetooth-discoverable](Assets/device-security-training.jpg)
 
 ### Device Security
 
@@ -336,7 +354,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 10. [**Mobile Device Security**](https://ransomleak.com/exercises/mobile-device-security/) — Find out how a free PDF editor turned a phone into a screen recorder by recognizing sideloaded APKs as a high-risk install path, refusing Accessibility Services access to non-essential apps, and auditing installed app permissions in device settings.
 
----
+![](Assets/divider.png)
+
+![Protecting sensitive information training: 3D office with unclassified records and a file sent to the wrong person](Assets/protecting-sensitive-information-training.jpg)
 
 ### Protecting Sensitive Information
 
@@ -354,7 +374,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 7. [**Metadata Awareness**](https://ransomleak.com/exercises/metadata-awareness/) — Find the hidden data left in a "redacted" document by identifying tracked changes, comments, and properties inside corporate files, understanding that PDF export does not sanitize, and telling a real redaction apart from a black box drawn over text.
 
----
+![](Assets/divider.png)
+
+![Incident reporting training: 3D security operations room with a suspicious alert and a clicked phishing link to report](Assets/incident-reporting-training.jpg)
 
 ### Incident Reporting
 
@@ -362,7 +384,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 2. [**Reporting Culture**](https://ransomleak.com/exercises/reporting-culture/) — Build a team that reports without fear. Practice blameless incident reporting, understand psychological safety principles, apply the aviation CRM framework.
 
----
+![](Assets/divider.png)
+
+![Phishing and impersonation training: 3D home office with a spoofed CEO email and a vishing call from fake IT support](Assets/phishing-impersonation-attacks-training.jpg)
 
 ### Phishing & Impersonation Attacks
 
@@ -400,7 +424,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 17. [**Verification Procedures**](https://ransomleak.com/exercises/verification-procedures/) — Verify a vendor's bank-detail change the right way by treating it as the highest-risk request in accounts payable, using the procurement-controlled vendor directory as the only trusted contact source, and rejecting phone numbers and reply-to addresses supplied in the request.
 
----
+![](Assets/divider.png)
+
+![GDPR compliance training: 3D reception with a fraudulent data subject access request (DSAR) and CCTV footage as personal data](Assets/gdpr-compliance-training.jpg)
 
 ### GDPR Compliance
 
@@ -440,7 +466,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 18. [**Principles and Legal Bases**](https://ransomleak.com/exercises/gdpr-principles-and-legal-bases/) — Pick the right lawful basis before processing starts by distinguishing the common Article 6 legal bases, recognizing consent as the most fragile option rather than the default, and applying the legitimate interests three-part test honestly.
 
----
+![](Assets/divider.png)
+
+![Safe communication and sharing training: 3D café with a cloud link shared with anyone and work chat on a personal app](Assets/safe-communication-sharing-training.jpg)
 
 ### Safe Communication & Sharing
 
@@ -458,7 +486,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 7. [**Secure Online Meetings**](https://ransomleak.com/exercises/secure-online-meetings/) — Spot an uninvited attendee in a video meeting, remove them, lock the meeting, and file the report by recognizing red flags on the participant card, using the remove-and-lock reflex within the first minute, and giving the SOC the artifacts it needs.
 
----
+![](Assets/divider.png)
+
+![Workplace security training: 3D office with a tailgater at the door and a printout left in the printer tray](Assets/workplace-security-training.jpg)
 
 ### Workplace Security
 
@@ -496,7 +526,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 17. [**Visitor Sign-in Gaps**](https://ransomleak.com/exercises/visitor-sign-in-gaps/) — Handle an unbooked visitor who says they have a ten o'clock meeting by checking the visitor register before opening the door, confirming with the named host rather than the visitor, and creating the register entry before letting them in.
 
----
+![](Assets/divider.png)
+
+![Remote and home office security training: 3D living room with a default-password home router and Wi-Fi without a VPN](Assets/remote-home-office-security-training.jpg)
 
 ### Remote & Home Office Security
 
@@ -506,7 +538,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 3. [**IoT & Smart Device Security**](https://ransomleak.com/exercises/iot-smart-device-security/) — Audit the smart devices sharing your home Wi-Fi by running a network scan to find every connected IoT device, replacing default credentials with unique passwords from a password manager, and updating firmware with automatic updates turned on.
 
----
+![](Assets/divider.png)
+
+![Working in public spaces training: 3D airport gate with a juice jacking USB charging port and exposed boarding pass details](Assets/working-in-public-spaces-training.jpg)
 
 ### Working in Public Spaces
 
@@ -526,7 +560,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 8. [**VPN on Public Wi-Fi**](https://ransomleak.com/exercises/vpn-on-public-wifi/) — Keep work traffic protected when the VPN drops mid-upload on public Wi-Fi by connecting to the VPN before starting work, understanding what HTTPS protects and what a VPN adds, and enabling a kill switch so apps cannot reconnect outside the tunnel.
 
----
+![](Assets/divider.png)
+
+![Real-world incidents training: 3D control room with an MGM-style help desk MFA reset and an unpatched server open to RCE](Assets/real-world-incidents-training.jpg)
 
 ### Real-World Incidents
 
@@ -538,7 +574,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 4. [**PHP2Shell RCE**](https://ransomleak.com/exercises/php2shell-rce/) — Contain an unauthenticated PHP runtime flaw that hands attackers a shell by explaining how it reaches remote code execution without a login, recognizing why Apache with mod_php is the highest-risk deployment, and completing remediation with an update and service restart.
 
----
+![](Assets/divider.png)
+
+![Security policies training: 3D classroom with an ignored acceptable use policy and personal apps on a work laptop](Assets/security-policies-your-role-training.jpg)
 
 ### Security Policies & Your Role
 
@@ -552,7 +590,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 5. [**Internet & Email Acceptable Use**](https://ransomleak.com/exercises/internet-email-acceptable-use/) — Stay within corporate internet and email policies. Recognize risky email forwarding behaviors, understand personal device boundaries at work, avoid common acceptable use violations.
 
----
+![](Assets/divider.png)
+
+![Security for managers and executives training: 3D boardroom with an urgent wire fraud request and an unrehearsed crisis plan](Assets/security-for-managers-executives-training.jpg)
 
 ### Security for Managers & Executives
 
@@ -576,7 +616,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 10. [**Vendor Risk Sign-off**](https://ransomleak.com/exercises/vendor-risk-sign-off/) — Review a vendor before your signature hands it customer data by recognizing red flags like optional MFA and unfinished audits, identifying contract clauses that leave you exposed, and applying security and procurement review before signing.
 
----
+![](Assets/divider.png)
+
+![EU AI Act compliance training: 3D office where high-risk AI screens applicants with no human oversight or AI disclosure](Assets/eu-ai-act-compliance-training.jpg)
 
 ### EU AI Act Compliance
 
@@ -597,7 +639,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 15. [**Using AI Tools Responsibly at Work**](https://ransomleak.com/exercises/responsible-ai-use-at-work/) — Make compliant AI choices through a normal working day by using only approved AI tools with valid DPAs, classifying data before pasting it into any AI, and disclosing AI assistance in your deliverables.
 16. [**EU AI Act Penalties and Enforcement**](https://ransomleak.com/exercises/ai-act-penalties-and-enforcement/) — Map the three-tier penalty structure to real enforcement scenarios by applying the right penalty tier to each violation, separating AI Office and national authority roles, and understanding personal liability for individuals.
 
----
+![](Assets/divider.png)
+
+![AI basics training: 3D living room with a deepfake video on the TV and an AI-generated image without a label](Assets/ai-basics-for-everyone-training.jpg)
 
 ### AI Basics for Everyone
 
@@ -609,7 +653,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 4. [**When AI Use Goes Wrong**](https://ransomleak.com/exercises/when-ai-use-goes-wrong/) — Understand who pays when AI use breaks the rules by mapping the three EU AI Act penalty tiers to the breaches they cover, separating organizational fines from employee disciplinary consequences, and recognizing that GDPR fines apply alongside AI Act penalties.
 
----
+![](Assets/divider.png)
+
+![OWASP Top 10 Privacy Risks training: classroom scene with excessive personal data collection and consent forms for everything](Assets/owasp-top-10-privacy-risks-training.jpg)
 
 ### OWASP Top 10 Privacy Risks
 
@@ -633,7 +679,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 10. [**Collection of Data Not Required for the User-consented Purpose**](https://ransomleak.com/exercises/collection-of-data-not-required/) — Strip a sign-up flow back to the data its purpose actually needs by collecting a field only when the purpose requires it, recognizing how contact uploads and background location expose people who never agreed, and restricting analytics events to an explicit property list.
 
----
+![](Assets/divider.png)
+
+![Handling controlled information (CUI) training: 3D control room with a USB drive crossing the air gap and CUI on a personal laptop](Assets/handling-controlled-information-training.jpg)
 
 ### Handling Controlled Information
 
@@ -653,7 +701,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 8. [**Secure Printing and Disposal**](https://ransomleak.com/exercises/printing-and-disposal/) — Account for every printed copy of a controlled document by counting readers before printing, numbering each copy and logging it in the register, and collecting every copy back at the end of the meeting.
 
----
+![](Assets/divider.png)
+
+![HIPAA compliance training: 3D clinic front desk with a patient record on an open screen and a staff door held for a stranger](Assets/hipaa-compliance-training.jpg)
 
 ### HIPAA Compliance
 
@@ -669,7 +719,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 6. [**Workstation Screen Privacy**](https://ransomleak.com/exercises/front-desk-screen-privacy/) — Stop a front-desk monitor from showing patient records to the waiting room by keeping screens turned away from public areas, ending an exposure before assessing how serious it was, and giving patients information without showing them your screen.
 
----
+![](Assets/divider.png)
+
+![PCI DSS training for frontline staff: 3D shop with a skimmer on the card terminal and a hidden camera over the PIN pad](Assets/pci-dss-compliance-training.jpg)
 
 ### PCI DSS for Frontline Staff
 
@@ -685,7 +737,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 6. [**Unverified Terminal Servicing**](https://ransomleak.com/exercises/unverified-terminal-servicing/) — Stop an unbooked "technician" from servicing your card terminal by recognizing that badges and paperwork do not prove a visit was booked, verifying with the provider on a known number, and spotting a swapped terminal by its missing serial label and tamper seal.
 
----
+![](Assets/divider.png)
+
+![OPSEC essentials training: 3D home and attacker rooms showing photo location leaks and a hijacked linked device](Assets/opsec-essentials-training.jpg)
 
 ### OPSEC Essentials
 
@@ -699,7 +753,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 5. [**Photo Location Leaks**](https://ransomleak.com/exercises/photo-metadata-and-backgrounds/) — Check what a photo reveals before you share it by explaining the time, device, and location data a phone stores in each file, spotting readable screens, whiteboards, and badges in the background, and checking a photo's info before posting.
 
----
+![](Assets/divider.png)
+
+![OPSEC for defense industry training: 3D trade show booth with demo unit tampering and an unlocked demo laptop](Assets/opsec-for-defense-industry-training.jpg)
 
 ### OPSEC for Defense Industry
 
@@ -723,7 +779,9 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 10. [**Unattended Demo Laptop**](https://ransomleak.com/exercises/unattended-demo-laptop/) — Protect a demo laptop on a public stand by recognizing that an unlocked screen can be read or photographed in seconds, locking it every time you step away, and keeping customer records off machines used for public demos.
 
----
+![](Assets/divider.png)
+
+![OPSEC for military personnel training: 3D field dugout with phone signal discipline and a fake military app update](Assets/opsec-for-military-personnel-training.jpg)
 
 ### OPSEC for Military Personnel
 
@@ -737,7 +795,7 @@ If you're interested, please feel free to **[reach out to us](https://ransomleak
 
 5. [**Video Geolocation Risks**](https://ransomleak.com/exercises/posting-from-the-front/) — See how strangers geolocated a clip with no faces or maps by recognizing what skylines, equipment, and timing give away, checking files for saved location data before they leave the phone, and routing material through the press officer instead of personal accounts.
 
----
+![](Assets/divider.png)
 
 ## Frequently asked questions about free security awareness training
 
@@ -755,7 +813,7 @@ Yes. Every exercise is a standard SCORM package, so it imports into any SCORM-co
 
 ### What topics does the security awareness training cover?
 
-Phishing, spear phishing, vishing, smishing, quishing, business email compromise, ransomware, password and MFA security, device and browser safety, remote work security, insider threats, data protection and GDPR, ISO 27001 policy awareness, incident reporting, EU AI Act compliance, and AI security based on the OWASP Top 10 for LLM Applications and the OWASP Top 10 for Agentic Applications. See the [full exercise catalog](#security-awareness-training-topics-full-exercise-catalog).
+Phishing, spear phishing, vishing, smishing, quishing, deepfakes, and business email compromise; ransomware, password and MFA security, device and browser safety; remote work, home network, and public Wi-Fi security; insider threats, tailgating, and workplace security; data protection, GDPR, the OWASP Top 10 Privacy Risks, HIPAA, PCI DSS, and handling controlled information (CUI and CMMC); ISO 27001 policy awareness and incident reporting; real-world breach case studies such as MGM Resorts; security for managers and executives; OPSEC for everyone, the defense industry, and military personnel; and AI security: AI at work, AI basics, EU AI Act compliance, secure AI-assisted development, and the OWASP Top 10 for LLM Applications, Agentic Applications, and MCP. See the [full exercise catalog](#security-awareness-training-topics-full-exercise-catalog).
 
 ### Is this security awareness training suitable for compliance requirements?
 
@@ -773,6 +831,6 @@ The content is branded by default. It can be white-labeled upon request, in acco
 
 Most free security awareness training is slide decks, PDFs, or videos. These are interactive, gamified, first-person exercises in a 3D office where employees make real decisions under pressure — closer to a phishing simulation than a lecture — with a 100% quiz threshold at the end of each module.
 
----
+![](Assets/divider.png)
 
 **Topics:** security awareness training · free security awareness training · free security awareness training for employees · open source security awareness training · free security awareness training for small business · security awareness training for nonprofits · security awareness training for universities · security awareness training for higher education · interactive security awareness training · gamified security awareness training · phishing awareness training for employees · free phishing awareness training · phishing simulation · security awareness training for employees · cyber security awareness training · cybersecurity awareness training · employee security awareness training · SCORM security awareness training · SCORM training modules · AI security awareness training · OWASP Top 10 LLM training · GDPR training · EU AI Act training · AI literacy training · ISO 27001 awareness training · NIS2 training · human risk management · security awareness training for MSPs
